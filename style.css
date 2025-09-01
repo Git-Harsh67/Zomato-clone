@@ -17,38 +17,40 @@
 .nav-sec-2{
     display: flex;
     align-items: center;
+    height: 50px;
     column-gap:10px ;
-    border: 1px solid #e2e1e1;
     border-radius: 8px;
     padding: 10px 0px;
-    box-shadow: 0px 0px 5px  #e0dfdf;
+    box-shadow: 0px 0px 3px  #e0dfdf;
 
 }
 .logo-location{
-    width: 18px;
-    margin-left: 10px;
+    width: 19px;
+    margin-left: 15px;
 }
 .text-location{
     border: none;
     outline: none;
+    color: #949393;
     width: 15em;
 }
 .Down-arrow{
-    width: 13px;
+    width: 16px;
 }
 
 .blank-bar{
     display: inline-block;
     width: 3px;
-    height: 20px;
-    background-color: #8d8c8c;
+    height: 25px;
+    background-color: #aeaeae;
 }
 .search-logo{
-    width: 14px;
+    width: 18px;
 }
 .text-search{
     border: none;
     outline: none;
+    color: #949393;
     width: 24em;
 }
 .nav-sec-3{
@@ -58,7 +60,76 @@
     font-family: sans-serif;
 }
 .para1{
-    color: #6c6c6c;
-    font-size: large;
-    font-weight: lighter;
+    color: #949393;
+    font-size: 1.1em;
+    font-weight: 100;
+}
+.main-one{
+   
+    margin-left: 210px;
+    margin-top: 40px;
+}
+.sec-one{
+    display: flex;
+    column-gap: 70px;
+}
+.option{
+    display: flex;
+    align-items: center;
+    font-size: larger;
+    font-family: sans-serif;
+    gap: 25px;
+}
+
+.Dining-img{
+    width: 40px;
+}
+.dining:hover{
+    color: orangered;
+}
+.delivery:hover{
+    color: orangered;
+}
+.nightlife:hover{
+    color: orangered;
+}
+.Delivery-img{
+    width: 40px;
+}
+.Nightlife-img{
+    width: 40px;
+}
+
+.sec-two{
+    font-family: sans-serif;
+    text-align: left;
+    margin-left:183px ;
+    margin-top: 50px;
+}
+.main-two-div1 > p{
+font-size: xx-large;
+margin-bottom: 20px;
+}
+.main-two-div2 {
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+}
+.main-two-div2-2{
+    color: orange;
+    display: flex;
+    column-gap: 12px;
+}
+.right-arrow{
+    width: 19px;
+}
+.main-two-div3{
+    display: flex;
+    column-gap:19px ;
+    margin-top:20px;
+}
+.restaurant-img{
+    width: 230px;
+    height: 300px;
+    border-radius: 8px;
 }
